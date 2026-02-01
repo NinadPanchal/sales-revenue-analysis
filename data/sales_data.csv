@@ -1,0 +1,7 @@
+date,order_id,product,category,quantity,price,cost
+2024-01-05,1001,Laptop,Electronics,2,60000,45000
+2024-01-10,1002,Phone,Electronics,5,30000,22000
+2024-02-02,1003,Headphones,Accessories,10,3000,1800
+2024-02-14,1004,Laptop,Electronics,1,60000,45000
+2024-03-01,1005,Chair,Furniture,4,7000,5000
+2024-03-10,1006,Desk,Furniture,2,12000,9000
